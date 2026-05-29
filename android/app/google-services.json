@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "274031982117",
+    "project_id": "allopharm-9c719",
+    "storage_bucket": "allopharm-9c719.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274031982117:android:4574c7b8435b32e46331cc",
+        "android_client_info": {
+          "package_name": "com.example.allopharm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZOp2-g2zb3-9-0b3LPGJwHKQtHngkftU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
